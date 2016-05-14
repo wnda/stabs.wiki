@@ -1,1 +1,5 @@
-- [ ] Refactor
+- [x] tabs initialised and triggered according to physical order in the DOM, not ids and other markup jank
+- [x] classList polyfill not required
+- [ ] option to use data-attributes instead of CSSClasses (theoretically desirable for some... not sure)
+- [ ] optimised implementation
+- [ ] ES6 version
